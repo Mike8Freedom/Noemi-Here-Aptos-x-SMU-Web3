@@ -2,7 +2,7 @@
 ✅ README.md 
 
 
-Noemi Here — AI Self-Resilience Assistant for Entrepreneurs
+Noemi Here — AI Self-Resilience Assistant for Founders & Builders
 
 A lightweight, voice-first AI system that delivers daily micro-practices, resilience protocols, emotional check-ins, and burnout-prevention support.
 
